@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Open-Data-Sharing-Protocol"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Open-Data-Sharing-Protocol?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Open-Data-Sharing-Protocol"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Open-Data-Sharing-Protocol?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Open-Data-Sharing-Protocol"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Open-Data-Sharing-Protocol?style=flat-square&logo=github&color=9cf" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Open-Data-Sharing-Protocol/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Open-Data-Sharing-Protocol?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Open-Data-Sharing-Protocol/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Open-Data-Sharing-Protocol?style=flat-square&logo=github&color=blue" alt="License" /></a>
@@ -71,7 +71,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects
 
-| Stars | Project | Description | License | Language |
+| GitHub_Stars | Project | Description | License | Language |
 |-------|---------|-------------|---------|----------|
 | [![Apache Polaris Stars](https://img.shields.io/github/stars/apache/polaris?style=social&label=Stars&color=white)](https://github.com/apache/polaris/stargazers) | **[Apache Polaris](https://github.com/apache/polaris)** (2,146 ⭐) | Interoperable, open source catalog for Apache Iceberg with REST API, RBAC, and multi-engine support. Powers Snowflake Open Data Sharing. | Apache-2.0 | Java |
 | [![Project Nessie Stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&label=Stars&color=white)](https://github.com/projectnessie/nessie/stargazers) | **[Project Nessie](https://github.com/projectnessie/nessie)** (1,533 ⭐) | Transactional catalog for data lakes with Git-like semantics (branching, tagging, merge) on Iceberg/Delta tables. | Apache-2.0 | Java |
@@ -84,7 +84,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | [![S3 Tables Catalog Stars](https://img.shields.io/github/stars/awslabs/s3-tables-catalog?style=social&label=Stars&color=white)](https://github.com/awslabs/s3-tables-catalog/stargazers) | **[S3 Tables Catalog](https://github.com/awslabs/s3-tables-catalog)** (153 ⭐) | Client library bridging S3 Tables control plane to engines like Spark/Flink with Iceberg table format. | Apache-2.0 | Java |
 | [![FAIRDOM-SEEK Stars](https://img.shields.io/github/stars/fairdom/seek?style=social&label=Stars&color=white)](https://github.com/fairdom/seek/stargazers) | **[FAIRDOM-SEEK](https://github.com/fairdom/seek)** (~180 ⭐) | Open-source (Ruby on Rails) web-based catalogue for FAIR data and research asset management using ISA framework. | BSD-3-Clause | Ruby |
 
-> **Sort order**: By GitHub stars (descending). Star counts fetched Dec 2024. Badges link to each repo's stargazers page.
+> **Sort order**: By GitHub_Stars (descending). Stars_Counts fetched Dec 2024. Badges link to each repo's stargazers page.
 
 ### Additional Notable Open-Source Options
 
